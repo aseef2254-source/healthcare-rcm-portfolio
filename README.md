@@ -1,1 +1,80 @@
-# healthcare-rcm-portfolio
+# Hi, I'm Aseef Saiyad 👋
+
+### Healthcare Revenue Cycle Management | Behavioral Health Operations | Revenue Integrity & Process Improvement
+
+I am a HIPAA-certified healthcare revenue cycle professional with over 8 years of experience in U.S. healthcare, specializing in behavioral health revenue cycle management and billing operations.
+
+My focus is on building efficient, scalable, and preventive revenue cycle processes that help healthcare organizations reduce revenue leakage, improve reimbursement, and achieve operational excellence.
+
+## My Professional Philosophy
+
+**Moving from Reactive to Preventive Revenue Cycle Management.**
+
+I believe in identifying the root cause of operational challenges rather than repeatedly resolving their consequences.
+
+## Areas of Expertise
+
+- End-to-End Revenue Cycle Management
+- Behavioral Health & Substance Use Disorder Billing
+- Accounts Receivable Management
+- Denial Management & Appeals
+- Revenue Leakage Identification
+- Insurance Payment Reconciliation
+- Eligibility & Benefits Verification
+- Revenue Integrity & Compliance
+- Operational Process Improvement
+- Financial Reporting & Analytics
+- Team Leadership & Training
+- SOP Development
+
+## Behavioral Health Specialization
+
+- Mental Health
+- Substance Use Disorders
+- Psychiatry
+- Outpatient Services (OP)
+- Intensive Outpatient Programs (IOP)
+- Partial Hospitalization Programs (PHP)
+- Residential Treatment (RTC)
+- Detoxification Services
+
+## Healthcare Platforms
+
+SimplePractice | KipuEMR | KipuRCM | Alleva | Zoobook | Sunwave | CollaborateMD | eClinicalWorks | Epic
+
+## Current Areas of Focus
+
+- Healthcare workflow automation
+- Revenue cycle analytics and dashboards
+- AI-assisted healthcare operations
+- Preventive billing frameworks
+- Payer contracting and credentialing workflows
+- Scalable behavioral health operations
+
+## My Mission
+
+To bridge the gap between healthcare operations, financial performance, and technology by developing practical solutions that improve revenue integrity and operational efficiency.
+
+## Let's Connect
+
+Open to professional collaborations, healthcare consulting, revenue cycle leadership, and innovative healthcare technology initiatives.
+
+---
+
+*All public portfolio projects use synthetic data and educational examples to protect patient privacy and organizational confidentiality.*
+
+## Featured Portfolio Projects
+
+| Project | Business Problem | Solution | Tools |
+|---|---|---|---|
+| [Denial Root-Cause Analysis](./denial-analysis/) | Denied claims reduce cash flow and increase rework | Categorizes denials, identifies preventable trends, and prioritizes corrective actions | Excel, PivotTables, Power BI |
+| [Behavioral Health AR Dashboard](./revenue-cycle-dashboard/) | Aging receivables are difficult to monitor consistently | Creates a claims-aging and collection workflow view with owner and payer accountability | Excel, Power Query, Power BI |
+| [Eligibility Verification Audit](./eligibility-verification/) | Eligibility failures create avoidable front-end denials | Establishes pre-service controls and a repeatable verification checklist | Excel, SOP Design |
+
+## Portfolio Approach
+
+1. Protect patient and organizational data with fully synthetic datasets.
+2. Define the operational problem and expected financial impact.
+3. Analyze trends by payer, denial category, service line, and aging bucket.
+4. Convert findings into workflows, controls, and prevention strategies.
+5. Document repeatable methods and measurable outcomes.

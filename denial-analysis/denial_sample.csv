@@ -1,0 +1,11 @@
+claim_id,payer,service_line,denial_category,status,claim_amount,aging_days,preventable
+SIM-001,Payer A,IOP,Authorization not obtained,Corrected,1240,18,Yes
+SIM-002,Payer B,PHP,Eligibility or coverage issue,Appeal,2180,35,Yes
+SIM-003,Payer C,Outpatient,Coding or modifier issue,Resolved,760,12,Yes
+SIM-004,Payer A,RTC,Missing or invalid documentation,Corrected,3250,26,Yes
+SIM-005,Payer D,Detox,Timely filing,Pending,890,68,No
+SIM-006,Payer B,IOP,Duplicate claim,Resolved,1480,9,Yes
+SIM-007,Payer C,PHP,Payer adjudication discrepancy,Appeal,2780,74,No
+SIM-008,Payer A,Outpatient,Authorization not obtained,Pending,620,31,Yes
+SIM-009,Payer D,RTC,Missing or invalid documentation,Corrected,4100,45,Yes
+SIM-010,Payer B,Detox,Eligibility or coverage issue,Resolved,1980,21,Yes
