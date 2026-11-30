@@ -61,7 +61,7 @@ Open to professional collaborations, healthcare consulting, revenue cycle leader
 
 ---
 
-*All public portfolio projects use synthetic data and educational examples to protect patient privacy and organizational confidentiality.*
+The original public demonstrations use synthetic data to protect patient and organizational confidentiality. Completed confidential professional work is presented through process narratives, without client records or invented financial results.
 
 ## Featured Portfolio Projects
 
@@ -78,3 +78,15 @@ Open to professional collaborations, healthcare consulting, revenue cycle leader
 3. Analyze trends by payer, denial category, service line, and aging bucket.
 4. Convert findings into workflows, controls, and prevention strategies.
 5. Document repeatable methods and measurable outcomes.
+
+## Website development
+
+The portfolio is a dependency-free static website for GitHub Pages. Open `index.html` through a local HTTP server to use the GitHub-editable article index. The original project folders remain available at their existing paths.
+
+- `node case-studies/build.mjs` regenerates the seven case pages from `content/projects.json`.
+- `node scripts/check.mjs` checks source integrity, links, metadata and approved content.
+- [Content guide](docs/CONTENT-GUIDE.md) explains how to publish articles, update cases and maintain testimonials.
+- [Content audit](docs/CONTENT-AUDIT.md) records evidence and boundaries.
+- [QA report](docs/QA-REPORT.md) records performed checks and screenshots.
+
+The site uses relative asset URLs under `/healthcare-rcm-portfolio/`, includes `.nojekyll`, and can be served directly from the existing GitHub Pages branch/root configuration. Changes are proposed on a development branch before merge.
