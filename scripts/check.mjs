@@ -6,6 +6,7 @@
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import vm from 'node:vm';
+import { spawnSync } from 'node:child_process';
 import { createHash } from 'node:crypto';
 import { fileURLToPath } from 'node:url';
 
@@ -26,7 +27,7 @@ const text = value => decode(value.replace(/<[^>]*>/g, '')).replace(/\s+/g, ' ')
 async function walk(directory) {
   const result = [];
   for (const entry of await fs.readdir(directory, { withFileTypes: true })) {
-    if (entry.name === '.git' || entry.name === 'node_modules') continue;
+    if (['.git','node_modules','dist'].includes(entry.name)) continue;
     const file = path.join(directory, entry.name);
     if (entry.isDirectory()) result.push(...await walk(file));
     else if (entry.isFile()) result.push(file);
@@ -164,9 +165,9 @@ for (const file of files.filter(file => file.endsWith('.json'))) {
   try { JSON.parse(await fs.readFile(file, 'utf8')); }
   catch (error) { fail(`${relative(file)}: invalid JSON: ${error.message}`); }
 }
-for (const file of files.filter(file => file.endsWith('.js'))) {
-  try { new vm.Script(await fs.readFile(file, 'utf8'), { filename: relative(file) }); }
-  catch (error) { fail(`${relative(file)}: script syntax: ${error.message}`); }
+for (const file of files.filter(file => /\.m?js$/.test(file))) {
+  const result = spawnSync(process.execPath, ['--check', file], { encoding: 'utf8' });
+  if (result.status !== 0) fail(`${relative(file)}: script syntax: ${result.stderr}`);
 }
 
 // Preserve the public evidence exactly (normalizing platform line endings).

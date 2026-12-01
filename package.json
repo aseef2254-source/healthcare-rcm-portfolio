@@ -1,11 +1,11 @@
 {
   "name": "aseef-saiyad-healthcare-rcm-portfolio",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "private": true,
   "type": "module",
   "description": "Dependency-free static consulting portfolio for GitHub Pages.",
   "scripts": {
-    "build": "node case-studies/build.mjs && node scripts/check.mjs",
+    "build": "node scripts/build.mjs",
     "check": "node scripts/check.mjs"
   }
 }

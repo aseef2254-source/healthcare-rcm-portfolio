@@ -2,7 +2,7 @@
 
 ### Healthcare Revenue Cycle Management | Behavioral Health Operations | Revenue Integrity & Process Improvement
 
-I am a HIPAA-certified healthcare revenue cycle professional with over 8 years of experience in U.S. healthcare, specializing in behavioral health revenue cycle management and billing operations.
+I have completed professional HIPAA training and am a healthcare revenue cycle professional with over 8 years of experience in U.S. healthcare, specializing in behavioral health revenue cycle management and billing operations.
 
 My focus is on building efficient, scalable, and preventive revenue cycle processes that help healthcare organizations reduce revenue leakage, improve reimbursement, and achieve operational excellence.
 
@@ -81,7 +81,7 @@ The original public demonstrations use synthetic data to protect patient and org
 
 ## Website development
 
-The portfolio is a dependency-free static website for GitHub Pages. Open `index.html` through a local HTTP server to use the GitHub-editable article index. The original project folders remain available at their existing paths.
+The portfolio is a dependency-free static website for GitHub Pages. Run `node scripts/build.mjs` and serve `dist/` through a local HTTP server. The original project folders remain available at their existing paths.
 
 - `node case-studies/build.mjs` regenerates the seven case pages from `content/projects.json`.
 - `node scripts/check.mjs` checks source integrity, links, metadata and approved content.
@@ -90,3 +90,16 @@ The portfolio is a dependency-free static website for GitHub Pages. Open `index.
 - [QA report](docs/QA-REPORT.md) records performed checks and screenshots.
 
 The site uses relative asset URLs under `/healthcare-rcm-portfolio/`, includes `.nojekyll`, and can be served directly from the existing GitHub Pages branch/root configuration. Changes are proposed on a development branch before merge.
+
+## Revenue Intelligence Experience — V2
+
+V2 adds an original 24-second film, four interactive educational experiences, six consulting solutions, a searchable newsroom and an expanded work library. The browser experience requires no runtime dependencies.
+
+- [V2 maintenance and deployment](docs/v2/MAINTENANCE.md)
+- [Creative research](docs/v2/CREATIVE-RESEARCH.md)
+- [Design system](docs/v2/DESIGN.md)
+- [Film production](docs/v2/FILM.md)
+- [V2 verification and limitations](docs/v2/QA.md)
+
+Earlier V1 reports are retained as historical records. V2 reports describe the current branch.
+
