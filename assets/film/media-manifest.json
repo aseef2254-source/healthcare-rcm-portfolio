@@ -1,0 +1,50 @@
+{
+  "title": "From Complexity to Clarity",
+  "duration": 24,
+  "width": 1280,
+  "height": 720,
+  "frameRate": 24,
+  "chapters": [
+    {
+      "name": "Fragmentation",
+      "start": 0,
+      "end": 4
+    },
+    {
+      "name": "Investigation",
+      "start": 4,
+      "end": 8
+    },
+    {
+      "name": "Intelligence",
+      "start": 8,
+      "end": 12
+    },
+    {
+      "name": "Resolution",
+      "start": 12,
+      "end": 16
+    },
+    {
+      "name": "Prevention",
+      "start": 16,
+      "end": 20
+    },
+    {
+      "name": "Identity",
+      "start": 20,
+      "end": 24
+    }
+  ],
+  "files": {
+    "chapter-1.jpg": 53622,
+    "chapter-2.jpg": 51801,
+    "chapter-3.jpg": 48428,
+    "chapter-4.jpg": 47721,
+    "chapter-5.jpg": 47001,
+    "chapter-6.jpg": 44886,
+    "complexity-to-clarity.mp4": 986936,
+    "complexity-to-clarity.webm": 954673,
+    "poster.jpg": 61083
+  }
+}

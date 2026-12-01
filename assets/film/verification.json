@@ -1,0 +1,20 @@
+{
+  "complexity-to-clarity.mp4": {
+    "decode": "passed",
+    "durationSeconds": 24,
+    "frames": 576,
+    "width": 1280,
+    "height": 720,
+    "fps": 24,
+    "bytes": 986936
+  },
+  "complexity-to-clarity.webm": {
+    "decode": "passed",
+    "durationSeconds": 24,
+    "frames": 576,
+    "width": 1280,
+    "height": 720,
+    "fps": 24,
+    "bytes": 954673
+  }
+}
