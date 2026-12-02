@@ -9,9 +9,12 @@ import vm from 'node:vm';
 import { spawnSync } from 'node:child_process';
 import { createHash } from 'node:crypto';
 import { fileURLToPath } from 'node:url';
+import { siteUrl, rewriteSiteUrls } from './site-config.mjs';
 
-const root = path.dirname(path.dirname(fileURLToPath(import.meta.url)));
-const site = new URL('https://aseef2254-source.github.io/healthcare-rcm-portfolio/');
+const sourceRoot = path.dirname(path.dirname(fileURLToPath(import.meta.url)));
+const checkingDist = process.argv.includes('--dist');
+const root = checkingDist ? path.join(sourceRoot, 'dist') : sourceRoot;
+const site = new URL(siteUrl);
 const errors = [];
 const warnings = [];
 const fail = message => errors.push(message);
@@ -53,7 +56,8 @@ const files = await walk(root);
 const htmlFiles = files.filter(file => file.endsWith('.html') && path.basename(file) !== 'template.html');
 const pages = new Map();
 for (const file of htmlFiles) {
-  const source = await fs.readFile(file, 'utf8');
+  const original = await fs.readFile(file, 'utf8');
+  const source = checkingDist ? original : rewriteSiteUrls(original);
   const elements = tags(source);
   const ids = new Set();
   for (const { attrs } of elements) {
@@ -88,21 +92,24 @@ async function checkReference(owner, reference, kind = 'link') {
   }
   if (resolved.origin !== site.origin) return;
   if (!resolved.pathname.startsWith(site.pathname)) {
-    fail(`${relative(owner)}: URL escapes the GitHub Pages project base: ${reference}`);
+    fail(`${relative(owner)}: URL escapes the configured site base: ${reference}`);
     return;
   }
   let localPath;
   try { localPath = decodeURIComponent(resolved.pathname.slice(site.pathname.length)); }
   catch { fail(`${relative(owner)}: invalid path encoding: ${reference}`); return; }
   if (!localPath || localPath.endsWith('/')) localPath += 'index.html';
-  const target = path.resolve(root, localPath);
+  let target = path.resolve(root, localPath);
   if (path.relative(root, target).startsWith('..')) {
     fail(`${relative(owner)}: path escapes repository: ${reference}`);
     return;
   }
-  try {
-    if (!(await fs.stat(target)).isFile()) throw new Error('not a file');
-  } catch {
+  const candidates = path.extname(target) ? [target] : [target, target + '.html', path.join(target, 'index.html')];
+  let found = false;
+  for (const candidate of candidates) {
+    try { if ((await fs.stat(candidate)).isFile()) { target = candidate; found = true; break; } } catch { /* Try the next static route form. */ }
+  }
+  if (!found) {
     fail(`${relative(owner)}: missing ${kind} target ${reference}`);
     return;
   }
@@ -184,7 +191,7 @@ for (const [file, expected] of Object.entries(evidence)) {
 }
 
 const homepage = pages.get(path.join(root, 'index.html'))?.source || '';
-const testimonials = JSON.parse(await fs.readFile(path.join(root, 'content/testimonials.json'), 'utf8'));
+const testimonials = JSON.parse(await fs.readFile(path.join(sourceRoot, 'content/testimonials.json'), 'utf8'));
 const quotes = [...homepage.matchAll(/<blockquote\b[^>]*>([\s\S]*?)<\/blockquote>/gi)].map(match => text(match[1]).replace(/^[“"]|[”"]$/g, ''));
 for (const review of testimonials.filter(review => review.approved)) {
   if (!review.permissionConfirmed) fail(`Testimonial ${review.id}: approved without recorded permission`);
@@ -193,7 +200,7 @@ for (const review of testimonials.filter(review => review.approved)) {
 }
 for (const quote of quotes) if (!testimonials.some(review => review.approved && review.permissionConfirmed && review.text === quote)) fail('Homepage contains a quotation without a matching approved testimonial record');
 
-const projects = JSON.parse(await fs.readFile(path.join(root, 'content/projects.json'), 'utf8'));
+const projects = JSON.parse(await fs.readFile(path.join(sourceRoot, 'content/projects.json'), 'utf8'));
 const slugs = new Set(projects.map(project => project.slug));
 if (slugs.size !== projects.length) fail('Duplicate project slugs');
 for (const project of projects) {
@@ -201,7 +208,7 @@ for (const project of projects) {
   if (!slugs.has(project.next)) fail(`Project ${project.slug}: next project does not exist`);
   await checkReference(path.join(root, 'index.html'), `case-studies/${project.slug}.html`, 'project');
 }
-const insights = JSON.parse(await fs.readFile(path.join(root, 'content/insights.json'), 'utf8'));
+const insights = JSON.parse(await fs.readFile(path.join(sourceRoot, 'content/insights.json'), 'utf8'));
 for (const article of insights.filter(article => article.status === 'published')) {
   if (!/^\d{4}-\d{2}-\d{2}$/.test(article.date) || !Number.isFinite(Date.parse(article.date))) fail(`Article ${article.id}: invalid publication date`);
   if (!article.url.startsWith('https://')) fail(`Article ${article.id}: expected a secure source URL`);
@@ -210,14 +217,20 @@ for (const article of insights.filter(article => article.status === 'published')
 }
 
 const sitemapFile = path.join(root, 'sitemap.xml');
-const sitemap = await fs.readFile(sitemapFile, 'utf8');
+const sitemapSource = await fs.readFile(sitemapFile, 'utf8');
+const sitemap = checkingDist ? sitemapSource : rewriteSiteUrls(sitemapSource);
 const sitemapUrls = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map(match => decode(match[1]));
 for (const url of sitemapUrls) await checkReference(sitemapFile, url, 'sitemap');
 for (const [file, { elements }] of pages) {
   const canonical = elements.find(element => element.name === 'link' && element.attrs.rel === 'canonical')?.attrs.href;
-  if (canonical && !sitemapUrls.includes(canonical)) fail(`${relative(file)}: canonical missing from sitemap`);
+  const noindex = elements.some(element => element.name === 'meta' && element.attrs.name === 'robots' && /\bnoindex\b/.test(element.attrs.content || ''));
+  if (canonical && !noindex && !sitemapUrls.includes(canonical)) fail(`${relative(file)}: canonical missing from sitemap`);
+  if (canonical && noindex && sitemapUrls.includes(canonical)) fail(`${relative(file)}: noindex page must not appear in sitemap`);
 }
 if (sitemapUrls.some(url => url.includes('template.html'))) fail('Authoring template must not appear in sitemap');
+const robotsSource = await fs.readFile(path.join(root, 'robots.txt'), 'utf8');
+const robots = checkingDist ? robotsSource : rewriteSiteUrls(robotsSource);
+if (!robots.includes(`Sitemap: ${siteUrl}sitemap.xml`)) fail('robots.txt: sitemap URL does not match configured site');
 
 // Known placeholder metrics from the preserved legacy README must never become
 // public claims in the new HTML. This guard does not replace editorial review.
@@ -231,7 +244,7 @@ if (!denialPage.includes('not client results or recovered revenue')) fail('Denia
 
 for (const warning of [...new Set(warnings)]) console.warn(`WARNING: ${warning}`);
 for (const error of errors) console.error(`ERROR: ${error}`);
-console.log(`Checked ${pages.size} HTML pages, ${localReferences} local references, ${anchors} anchors, ${structuredBlocks} JSON-LD blocks and ${inlineScripts} inline scripts.`);
+console.log(`Checked ${checkingDist ? 'deployment output' : 'source'}: ${pages.size} HTML pages, ${localReferences} local references, ${anchors} anchors, ${structuredBlocks} JSON-LD blocks and ${inlineScripts} inline scripts.`);
 console.log(`Preserved ${Object.keys(evidence).length} original project files; checked testimonial approval/text and ${recordCount} synthetic records.`);
 if (errors.length) { console.error(`${errors.length} integrity check(s) failed.`); process.exitCode = 1; }
 else console.log(`Static checks passed${warnings.length ? ' with warnings to review' : ''}. Browser layout, interactions and accessibility still require manual QA.`);

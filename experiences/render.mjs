@@ -28,7 +28,7 @@ export function renderPayers(rows) {
 export function renderDenials(rows) {
   const groups = denialGroups(rows);
   const total = summarize(rows);
-  return `<p class="chart-description"><strong>${total.deniedCount} denied accounts</strong> · ${money(total.deniedCents)} expected balance in this selection.</p>`
+  return `<p class="chart-description"><strong>${total.deniedCount} denied ${total.deniedCount === 1 ? 'account' : 'accounts'}</strong> · ${money(total.deniedCents)} expected balance in this selection.</p>`
     + (groups.length ? `<ul class="cause-list">${groups.map(group => `<li><span>${e(group.label)}</span><strong>${money(group.cents)}</strong></li>`).join('')}</ul>` : '<p class="empty-state">No denied accounts in this selection.</p>');
 }
 
@@ -44,7 +44,7 @@ export function renderReconciliationRows(rows) {
 
 export function renderReconciliationTotals(rows) {
   const t = summarize(rows);
-  return `<tr><th scope="row" colspan="2">Filtered totals</th>${['chargeCents','adjustmentCents','expectedCents','eraCents','pmsCents','bankCents','balanceCents','postingNetCents','depositNetCents'].map(key => `<td class="numeric">${money(t[key])}</td>`).join('')}<td>${t.count} accounts</td></tr>`;
+  return `<tr><th scope="row" colspan="2">Filtered totals</th>${['chargeCents','adjustmentCents','expectedCents','eraCents','pmsCents','bankCents','balanceCents','postingNetCents','depositNetCents'].map(key => `<td class="numeric">${money(t[key])}</td>`).join('')}<td>${t.count} ${t.count === 1 ? 'account' : 'accounts'}</td></tr>`;
 }
 
 export function renderRecord(row) {

@@ -1,0 +1,6 @@
+# Static responses only. Keep Cloudflare's default cache behavior for these
+# versioned deployments; asset filenames are not content hashes.
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=()

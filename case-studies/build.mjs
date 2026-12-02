@@ -1,7 +1,8 @@
-// Optional authoring helper. Generated HTML runs on GitHub Pages without a build.
+// Authoring helper. Generated HTML is portable across static hosting providers.
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { siteUrl, sitePageUrl, siteAssetUrl } from '../scripts/site-config.mjs';
 
 const directory = path.dirname(fileURLToPath(import.meta.url));
 const root = path.dirname(directory);
@@ -41,14 +42,17 @@ filter.addEventListener('change',()=>{let count=0;records.forEach(row=>{row.hidd
 </script>`;
 
 for (const project of projects) {
-  if (!/^[a-z0-9-]+$/.test(project.slug)) throw new Error('Invalid project slug');
+  if (!/^[a-z0-9-]+$/.test(project.slug) || !/^[a-z0-9-]+$/.test(project.serviceSlug)) throw new Error('Invalid project or service slug');
+  for (const field of ['clientDecision', 'bestFit', 'serviceTitle', 'ctaLabel']) {
+    if (!project[field]?.trim()) throw new Error(`Missing ${field} for ${project.slug}`);
+  }
   const next = projects.find(candidate => candidate.slug === project.next);
   if (!next) throw new Error(`Missing next project for ${project.slug}`);
-  const url = `https://aseef2254-source.github.io/healthcare-rcm-portfolio/case-studies/${project.slug}.html`;
-  const schema = { '@context': 'https://schema.org', '@type': 'CreativeWork', name: project.title, description: project.intro, url, author: { '@type': 'Person', name: 'Aseef Saiyad', url: 'https://aseef2254-source.github.io/healthcare-rcm-portfolio/' } };
+  const url = sitePageUrl(`case-studies/${project.slug}.html`);
+  const schema = { '@context': 'https://schema.org', '@type': 'CreativeWork', name: project.title, description: project.intro, url, author: { '@type': 'Person', name: 'Aseef Saiyad', url: siteUrl } };
   const w = walkthroughs[project.slug];
   const values = {
-    TITLE: escape(project.title), INTRO: escape(project.intro), URL: url,
+    TITLE: escape(project.title), INTRO: escape(project.intro), URL: url, IMAGE_URL: siteAssetUrl('assets/social-sharing.jpg'),
     ART: artwork(project),
     WALKTHROUGH: `<section class="case-section case-walkthrough" id="walkthrough"><p class="eyebrow">Illustrative walkthrough</p><h2>${escape(w[0])}</h2><p class="walk-disclosure">A fictional process example to explain the approach, not a client case record or result.</p><ol><li><span>Evidence to inspect</span><p>${escape(w[1])}</p></li><li><span>Decision to make</span><p>${escape(w[2])}</p></li><li><span>Control to carry forward</span><p>${escape(w[3])}</p></li></ol></section>`,
     LESSON_TITLE: escape(w[4]), LESSON: escape(w[5]), EXPERIENCE_URL: `../experiences/${w[6]}.html`, EXPERIENCE_LABEL: escape(w[7]),
@@ -60,7 +64,9 @@ for (const project of projects) {
     DEMO: project.slug === 'denial-root-cause' ? demo : '',
     DELIVERABLES: list(project.deliverables), VALUE: escape(project.value), EVIDENCE: escape(project.evidence), TOOLS: list(project.tools),
     SOURCE: project.source ? `<a class="text-link" href="https://github.com/aseef2254-source/healthcare-rcm-portfolio/tree/main/${encodeURIComponent(project.source)}">Explore the original project</a>` : '',
-    SUBJECT: encodeURIComponent('Consulting inquiry: ' + project.title),
+    CLIENT_DECISION: escape(project.clientDecision), BEST_FIT: escape(project.bestFit),
+    SERVICE_URL: `../services/${project.serviceSlug}.html`, SERVICE_TITLE: escape(project.serviceTitle), CTA_LABEL: escape(project.ctaLabel),
+    INQUIRY_URL: escape(`mailto:saiyad.aseef@gmail.com?${new URLSearchParams({subject: 'Consulting inquiry: ' + project.title, body: 'Hello Aseef,\n\nOrganization:\nCurrent challenge:\nDesired support:\nPreferred contact method:\n\nI will keep patient-identifiable information and confidential records out of this initial inquiry.'}).toString()}`),
     NEXT_TITLE: escape(next.title), NEXT_SLUG: next.slug,
     SCRIPT: project.slug === 'denial-root-cause' ? script : ''
   };
