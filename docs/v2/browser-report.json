@@ -1,0 +1,170 @@
+{
+  "testedAt": "2026-12-01T04:25:17.290Z",
+  "browser": "158.0.8127.37",
+  "base": "http://127.0.0.1:4173/healthcare-rcm-portfolio/",
+  "viewports": [
+    {
+      "width": 1920,
+      "height": 1080,
+      "pages": 26
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "pages": 26
+    },
+    {
+      "width": 1280,
+      "height": 800,
+      "pages": 26
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "pages": 26
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "pages": 26
+    },
+    {
+      "width": 360,
+      "height": 800,
+      "pages": 26
+    }
+  ],
+  "interactions": [
+    {
+      "name": "Mobile menu keyboard and Escape",
+      "passed": true
+    },
+    {
+      "name": "First film seek and reduced-motion opt-in",
+      "passed": true
+    },
+    {
+      "name": "Technology filter and detail",
+      "passed": true
+    },
+    {
+      "name": "Inquiry creates a reviewable mail draft",
+      "passed": true
+    },
+    {
+      "name": "Work library filters",
+      "passed": true
+    },
+    {
+      "name": "Newsroom search, empty state and reset",
+      "passed": true
+    },
+    {
+      "name": "Preserved denial CSV filter",
+      "passed": true
+    },
+    {
+      "name": "Universe all stages, keyboard and deep link",
+      "passed": true
+    },
+    {
+      "name": "Claim journey navigation and scroll state",
+      "passed": true
+    },
+    {
+      "name": "Detective seven scenarios and evidence reset",
+      "passed": true
+    },
+    {
+      "name": "Lab filters, chart action, record selection and reset",
+      "passed": true
+    },
+    {
+      "name": "No-JavaScript fallbacks",
+      "passed": true
+    }
+  ],
+  "metrics": [
+    {
+      "label": "desktop",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "throttle": "unthrottled localhost",
+      "lcp": 344,
+      "cls": 0.000035558629918981486,
+      "longTasks": 1,
+      "resources": [
+        {
+          "name": "poster.jpg",
+          "transferBytes": 61383
+        },
+        {
+          "name": "site.css",
+          "transferBytes": 41790
+        },
+        {
+          "name": "experience.css",
+          "transferBytes": 22279
+        },
+        {
+          "name": "aseef-avatar.jpg",
+          "transferBytes": 3848
+        },
+        {
+          "name": "experience.js",
+          "transferBytes": 7374
+        },
+        {
+          "name": "film.js",
+          "transferBytes": 14590
+        },
+        {
+          "name": "favicon.svg",
+          "transferBytes": 593
+        }
+      ],
+      "domContentLoaded": 36.60000002384186
+    },
+    {
+      "label": "mobile",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "throttle": "150ms RTT, 1.57Mbps down, 4× CPU",
+      "lcp": 3196,
+      "cls": 0,
+      "longTasks": 0,
+      "resources": [
+        {
+          "name": "site.css",
+          "transferBytes": 41790
+        },
+        {
+          "name": "experience.css",
+          "transferBytes": 22279
+        },
+        {
+          "name": "experience.js",
+          "transferBytes": 7374
+        },
+        {
+          "name": "aseef-avatar.jpg",
+          "transferBytes": 3848
+        },
+        {
+          "name": "poster.jpg",
+          "transferBytes": 61383
+        },
+        {
+          "name": "favicon.svg",
+          "transferBytes": 593
+        }
+      ],
+      "domContentLoaded": 3089.5
+    }
+  ],
+  "errors": []
+}

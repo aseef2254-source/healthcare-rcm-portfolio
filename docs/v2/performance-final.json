@@ -1,0 +1,66 @@
+{
+  "testedAt": "2026-12-01T14:18:43.593Z",
+  "method": "Three fresh Chrome contexts per profile. Mobile CDP throttle: 150ms latency, 196608 bytes/sec download, 98304 bytes/sec upload, 4x CPU. Uncompressed localhost HTTP. No Lighthouse or field INP score.",
+  "results": [
+    {
+      "device": "desktop",
+      "run": 1,
+      "lcp": 936,
+      "cls": 0.000035558629918981486,
+      "longTasks": 2,
+      "lcpElement": "<img id=\"film-poster\" src=\"assets/film/poster.jpg\" alt=\"Original optical structures connected by emerald pathways, representing a revenue cycle becoming organized\" width=\"1280\" height=\"720\" fetchprior",
+      "bytes": 183589,
+      "overflow": false
+    },
+    {
+      "device": "desktop",
+      "run": 2,
+      "lcp": 268,
+      "cls": 0.000035558629918981486,
+      "longTasks": 1,
+      "lcpElement": "<img id=\"film-poster\" src=\"assets/film/poster.jpg\" alt=\"Original optical structures connected by emerald pathways, representing a revenue cycle becoming organized\" width=\"1280\" height=\"720\" fetchprior",
+      "bytes": 183589,
+      "overflow": false
+    },
+    {
+      "device": "desktop",
+      "run": 3,
+      "lcp": 244,
+      "cls": 0.000035558629918981486,
+      "longTasks": 0,
+      "lcpElement": "<img id=\"film-poster\" src=\"assets/film/poster.jpg\" alt=\"Original optical structures connected by emerald pathways, representing a revenue cycle becoming organized\" width=\"1280\" height=\"720\" fetchprior",
+      "bytes": 183589,
+      "overflow": false
+    },
+    {
+      "device": "mobile",
+      "run": 1,
+      "lcp": 2324,
+      "cls": 0,
+      "longTasks": 0,
+      "lcpElement": "<img id=\"film-poster\" src=\"assets/film/poster.jpg\" alt=\"Original optical structures connected by emerald pathways, representing a revenue cycle becoming organized\" width=\"1280\" height=\"720\" fetchprior",
+      "bytes": 168999,
+      "overflow": false
+    },
+    {
+      "device": "mobile",
+      "run": 2,
+      "lcp": 2344,
+      "cls": 0,
+      "longTasks": 0,
+      "lcpElement": "<img id=\"film-poster\" src=\"assets/film/poster.jpg\" alt=\"Original optical structures connected by emerald pathways, representing a revenue cycle becoming organized\" width=\"1280\" height=\"720\" fetchprior",
+      "bytes": 168999,
+      "overflow": false
+    },
+    {
+      "device": "mobile",
+      "run": 3,
+      "lcp": 2204,
+      "cls": 0,
+      "longTasks": 0,
+      "lcpElement": "<img id=\"film-poster\" src=\"assets/film/poster.jpg\" alt=\"Original optical structures connected by emerald pathways, representing a revenue cycle becoming organized\" width=\"1280\" height=\"720\" fetchprior",
+      "bytes": 168999,
+      "overflow": false
+    }
+  ]
+}

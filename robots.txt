@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://aseef2254-source.github.io/healthcare-rcm-portfolio/sitemap.xml
