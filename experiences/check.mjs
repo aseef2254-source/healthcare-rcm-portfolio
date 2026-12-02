@@ -1,3 +1,4 @@
+import { sitePageUrl } from '../scripts/site-config.mjs';
 import assert from 'node:assert/strict';
 import { readFile, stat } from 'node:fs/promises';
 import { AGING_BUCKETS, STATUSES, validateRecord, filterRecords, summarize, agingGroups, payerGroups, denialGroups, balance, postingDifference, depositDifference, prioritize } from './finance.mjs';
@@ -76,7 +77,7 @@ const routes = ['index.html','revenue-universe.html','claim-journey.html','denia
 for (const route of routes) {
   const html = await readFile(new URL(route, import.meta.url), 'utf8');
   assert.equal((html.match(/<h1(?:\s|>)/g) || []).length, 1, `${route}: exactly one primary heading`);
-  assert.ok(html.includes(`https://aseef2254-source.github.io/healthcare-rcm-portfolio/experiences/${route}`), `${route}: base-path-safe canonical`);
+  assert.ok(html.includes(sitePageUrl('experiences/' + route)), `${route}: base-path-safe canonical`);
   assert.ok(html.includes('mailto:saiyad.aseef@gmail.com') && html.includes('tel:+19718371034'), `${route}: static contact links`);
   assert.ok(html.includes('content="width=device-width, initial-scale=1"'), `${route}: responsive viewport`);
   const ids = [...html.matchAll(/\bid="([^"]+)"/g)].map(match => match[1]);

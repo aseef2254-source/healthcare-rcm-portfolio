@@ -5,7 +5,7 @@
     "category": "Revenue integrity",
     "eyebrow": "Denials & preventive controls",
     "status": "Published framework + dataset",
-    "evidence": "Public analysis framework and a 10-record synthetic dataset.",
+    "evidence": "Published denial-analysis framework with a ten-record synthetic dataset. The public artifact demonstrates the method.",
     "intro": "Trace the denial back to the process that created it. Turn claim-level follow-up into a repeatable prevention workflow.",
     "challenge": "A denial queue can show what has not been paid without explaining why the same problems keep returning. Authorization, coverage, documentation and payer discrepancies require different owners and different corrective actions.",
     "objective": "Create a consistent way to classify denials, separate claim resolution from prevention, and connect each recurring issue to an operational control.",
@@ -39,7 +39,7 @@
       "Recommended views for payer, category, service line and unresolved aging.",
       "A documented set of preventive controls and escalation questions."
     ],
-    "value": "The framework makes denial discussion more actionable: what needs to happen to the claim, who owns the next step, and what would prevent the issue from recurring. It is a decision-support approach; it does not establish a client recovery result.",
+    "value": "The framework connects each denial category to an investigation path and a responsible team. It helps distinguish account resolution from the process change needed to address recurrence.",
     "source": "denial-analysis",
     "flow": [
       "Denial signal",
@@ -47,7 +47,12 @@
       "Resolution path",
       "Preventive control"
     ],
-    "next": "behavioral-health-ar"
+    "next": "behavioral-health-ar",
+    "clientDecision": "Decide which accounts need correction, an appeal, more evidence or an upstream process change.",
+    "bestFit": "A team facing repeat denials that needs a consistent investigation method.",
+    "serviceSlug": "revenue-recovery",
+    "serviceTitle": "AR & denial resolution",
+    "ctaLabel": "Discuss your denial queue"
   },
   {
     "slug": "behavioral-health-ar",
@@ -55,7 +60,7 @@
     "category": "Financial visibility",
     "eyebrow": "Accounts receivable & prioritization",
     "status": "Published dashboard framework",
-    "evidence": "A documented dashboard specification and workflow; no finished dashboard workbook is published.",
+    "evidence": "Published dashboard specification and workflow. The available artifact is a documented framework, not a finished dashboard workbook.",
     "intro": "Give leadership a clearer view of aging receivables—and give every account a meaningful next action.",
     "challenge": "Aging totals alone do not reveal whether a balance is waiting on a payer, blocked by a denial, or missing a clear owner. Teams need both an executive view and a practical follow-up queue.",
     "objective": "Define an AR management view that connects receivable aging, payer performance and daily work accountability.",
@@ -79,8 +84,8 @@
     ],
     "tools": [
       "Excel reporting approach",
-      "Power Query workflow",
-      "Power BI reporting design",
+      "Proposed Power Query workflow",
+      "Proposed Power BI reporting views",
       "AR work queue design"
     ],
     "deliverables": [
@@ -89,7 +94,7 @@
       "Owner and next-follow-up fields for accountability.",
       "A recommended refresh and management-review workflow."
     ],
-    "value": "The design connects management visibility with daily execution. Its purpose is to make delays, unresolved denials and missing follow-up easier to investigate; no realized collection improvement is claimed.",
+    "value": "The design connects a leadership view of aging and payer issues to a practical account-level queue. It provides a structure for reviewing ownership, next actions and unresolved exceptions.",
     "source": "revenue-cycle-dashboard",
     "flow": [
       "Aging view",
@@ -97,7 +102,12 @@
       "Assigned owner",
       "Next action"
     ],
-    "next": "eligibility-vob"
+    "next": "eligibility-vob",
+    "clientDecision": "Identify which aging accounts need action now and what each owner should do next.",
+    "bestFit": "Practice or RCM leaders seeking a clearer view of aging, payer issues and follow-up ownership.",
+    "serviceSlug": "revenue-recovery",
+    "serviceTitle": "AR & denial resolution",
+    "ctaLabel": "Discuss your AR priorities"
   },
   {
     "slug": "eligibility-vob",
@@ -105,7 +115,7 @@
     "category": "Preventive operations",
     "eyebrow": "Front-end revenue protection",
     "status": "Published verification framework",
-    "evidence": "A public verification checklist, audit fields and exception-escalation workflow.",
+    "evidence": "Published verification checklist, audit fields and exception-escalation workflow.",
     "intro": "Revenue integrity begins before the claim. Build a more consistent handoff from coverage verification to service readiness.",
     "challenge": "An active policy is only one part of a complete verification. Behavioral health benefits, network participation, visit limits, authorization and secondary coverage can create downstream exceptions when they are not reviewed together.",
     "objective": "Establish a repeatable eligibility and benefits verification workflow for outpatient, IOP, PHP, residential and detoxification services.",
@@ -139,7 +149,7 @@
       "Escalation paths for common coverage and authorization exceptions.",
       "Suggested quality measures for ongoing process review."
     ],
-    "value": "A repeatable front-end process helps teams recognize unresolved questions earlier and maintain a usable verification trail. Benefits verification is not a guarantee of payment; payer requirements must be checked for the service and date involved.",
+    "value": "A repeatable verification process preserves the source, result and unresolved questions at each handoff. It supports earlier escalation and a more useful account-readiness record. Verification does not guarantee payment.",
     "source": "eligibility-verification",
     "flow": [
       "Coverage",
@@ -147,7 +157,12 @@
       "Authorization",
       "Exception handoff"
     ],
-    "next": "payment-reconciliation"
+    "next": "payment-reconciliation",
+    "clientDecision": "Establish what has been verified, what remains uncertain and who resolves each readiness exception.",
+    "bestFit": "Behavioral health teams seeking a consistent handoff between verification, scheduling and billing.",
+    "serviceSlug": "behavioral-health-billing",
+    "serviceTitle": "Behavioral health billing",
+    "ctaLabel": "Discuss front-end readiness"
   },
   {
     "slug": "payment-reconciliation",
@@ -155,7 +170,7 @@
     "category": "Revenue integrity",
     "eyebrow": "Payments & financial control",
     "status": "Completed professional work",
-    "evidence": "Completed work described in the existing portfolio. Confidential work products are not published.",
+    "evidence": "Completed professional reconciliation work, presented through a process narrative. Original working files remain confidential.",
     "intro": "Bring posted payments, remittances and bank deposits into one disciplined reconciliation process.",
     "challenge": "Posted amounts, remittance detail and bank activity can tell different parts of the same payment story. When exceptions remain mixed with confirmed matches, teams lose clarity about what still needs investigation.",
     "objective": "Develop a structured approach to comparing payment records, separating confirmed matches from exceptions and supporting focused investigation.",
@@ -184,11 +199,11 @@
       "Reconciliation controls"
     ],
     "deliverables": [
-      "A structured payment reconciliation approach.",
-      "Separation of confirmed matches from unresolved items.",
-      "A basis for focused payment and posting investigation."
+      "A structured approach to comparing posted payments, remittances and deposits.",
+      "A distinction between confirmed matches and items requiring investigation.",
+      "A focused process for investigating unmatched payment or posting items."
     ],
-    "value": "The work supports clearer payment visibility and more disciplined exception review. Confidential originals and client-level financial figures are withheld; no recovered amount or performance percentage is claimed.",
+    "value": "The work establishes a clear distinction between confirmed matches and unresolved payment questions. That distinction keeps investigation focused and provides a more useful basis for financial review.",
     "source": null,
     "flow": [
       "Posted payment",
@@ -196,7 +211,12 @@
       "Bank deposit",
       "Exception review"
     ],
-    "next": "revenue-leakage"
+    "next": "revenue-leakage",
+    "clientDecision": "Separate confirmed payment matches from posting differences and deposit questions that still need investigation.",
+    "bestFit": "Practice owners and financial teams seeking a clearer explanation of payment discrepancies.",
+    "serviceSlug": "revenue-integrity",
+    "serviceTitle": "Revenue integrity",
+    "ctaLabel": "Discuss a reconciliation review"
   },
   {
     "slug": "revenue-leakage",
@@ -204,7 +224,7 @@
     "category": "Revenue integrity",
     "eyebrow": "Root causes & corrective action",
     "status": "Completed professional framework",
-    "evidence": "Revenue leakage tracking and RCA/CAP workflows are documented in the existing portfolio; confidential originals are not published.",
+    "evidence": "Completed revenue-leakage tracking and root-cause/corrective-action frameworks. Confidential originals are not published.",
     "intro": "Make recurring revenue issues visible, assign a response, and connect correction to prevention.",
     "challenge": "Individual claim fixes can hide recurring operational issues. A useful exception process needs to preserve the reason for the problem and connect it to a correction that can be followed through.",
     "objective": "Provide a structured tracking approach for revenue leakage and root-cause/corrective-action workflows.",
@@ -237,7 +257,7 @@
       "Root-cause analysis and corrective-action workflows.",
       "An operational structure for recurring issue review."
     ],
-    "value": "These frameworks support a more organized response to recurring revenue issues. They are completed professional work; the public description does not disclose confidential account details or assert a quantified financial outcome.",
+    "value": "The frameworks connect recurring exceptions with root-cause review and corrective action. They provide a structure for examining what changed after a response, while keeping unresolved balances distinct from confirmed losses.",
     "source": null,
     "flow": [
       "Exception",
@@ -245,7 +265,12 @@
       "Root cause",
       "Corrective action"
     ],
-    "next": "operations-sops"
+    "next": "operations-sops",
+    "clientDecision": "Determine which recurring exception needs corrective action and how to revisit that action.",
+    "bestFit": "An operations team that repeatedly resolves the same billing problem without a clear prevention owner.",
+    "serviceSlug": "revenue-integrity",
+    "serviceTitle": "Revenue integrity",
+    "ctaLabel": "Discuss recurring revenue issues"
   },
   {
     "slug": "operations-sops",
@@ -253,7 +278,7 @@
     "category": "Operational leadership",
     "eyebrow": "People, process & ownership",
     "status": "Completed professional frameworks",
-    "evidence": "Task/follow-up management, workflow development and process documentation are described in the existing portfolio.",
+    "evidence": "Completed task-management and process-documentation work, supported by project leadership experience. Confidential operating documents are not published.",
     "intro": "Give billing and AR teams a shared way to organize work, escalate issues and carry the next action forward.",
     "challenge": "Billing operations involve many handoffs. A task without a clear next step, or a process understood differently by each team member, can create repeat work and make prioritization difficult.",
     "objective": "Support consistent execution through task management, follow-up frameworks and practical process documentation.",
@@ -286,7 +311,7 @@
       "Billing workflow and process documentation.",
       "Leadership and escalation support for operational execution."
     ],
-    "value": "The work helps make ownership and process expectations clearer across billing and AR operations. Confidential operating documents are not reproduced, and team sizes or productivity outcomes are not inferred.",
+    "value": "The work gives billing and AR activity a shared operating structure. Task management, SOPs and escalation guidance make it easier to explain responsibilities and carry work across team handoffs.",
     "source": null,
     "flow": [
       "Prioritize",
@@ -294,7 +319,12 @@
       "Follow up",
       "Document"
     ],
-    "next": "training-framework"
+    "next": "training-framework",
+    "clientDecision": "Clarify who owns the next action, when to escalate and how a billing task reaches a documented conclusion.",
+    "bestFit": "Billing or AR teams that need more consistent ownership, documentation and handoffs.",
+    "serviceSlug": "operational-transformation",
+    "serviceTitle": "RCM operations & team development",
+    "ctaLabel": "Discuss your operating workflow"
   },
   {
     "slug": "training-framework",
@@ -302,7 +332,7 @@
     "category": "Operational leadership",
     "eyebrow": "Team development & process knowledge",
     "status": "Completed professional resources",
-    "evidence": "Billing training resources and AR/billing team training are described in the existing portfolio.",
+    "evidence": "Completed billing training resources and AR/billing team-training contributions. The public page describes the approach without disclosing internal materials.",
     "intro": "Turn billing experience into practical resources that help teams understand the work behind the workflow.",
     "challenge": "Teams need more than instructions to repeat a task. They need enough process context to recognize exceptions, ask the right questions and know when to escalate.",
     "objective": "Support billing and AR team development through training resources and practical workflow guidance.",
@@ -335,7 +365,7 @@
       "AR and billing team training contributions.",
       "Workflow guidance informed by operational experience."
     ],
-    "value": "The resources support knowledge transfer and more consistent operational understanding. No training headcount, certification program or measured performance uplift is claimed.",
+    "value": "The resources connect process instructions with the judgment needed to recognize and route exceptions. They support knowledge transfer without implying a certification program or a measured performance outcome.",
     "source": null,
     "flow": [
       "Explain",
@@ -343,6 +373,11 @@
       "Review",
       "Reinforce"
     ],
-    "next": "denial-root-cause"
+    "next": "denial-root-cause",
+    "clientDecision": "Help team members recognize exceptions, understand the required evidence and know when to escalate.",
+    "bestFit": "Billing and AR teams that need practical guidance alongside their written workflows.",
+    "serviceSlug": "operational-transformation",
+    "serviceTitle": "RCM operations & team development",
+    "ctaLabel": "Discuss billing-team support"
   }
 ]

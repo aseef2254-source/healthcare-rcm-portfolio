@@ -29,13 +29,14 @@ function update(writeURL = true) {
   const filters = Object.fromEntries(Object.entries(selects).map(([key, select]) => [key, select.value]));
   filtered = filterRecords(ledger, filters);
   const totals = summarize(filtered);
-  document.getElementById('lab-result-count').textContent = `${totals.count} synthetic accounts · ${totals.exceptionCount} open exceptions`;
+  document.getElementById('lab-result-count').textContent = `${totals.count} synthetic ${totals.count === 1 ? 'account' : 'accounts'} · ${totals.exceptionCount} open ${totals.exceptionCount === 1 ? 'exception' : 'exceptions'}`;
   document.getElementById('lab-metrics').innerHTML = renderMetrics(filtered);
   document.getElementById('aging-chart').innerHTML = renderAging(filtered);
   document.getElementById('payer-chart').innerHTML = renderPayers(filtered);
   document.getElementById('denial-summary').innerHTML = renderDenials(filtered);
   document.getElementById('leakage-value').textContent = money(totals.underpaymentCents);
-  document.getElementById('leakage-count').textContent = `${filtered.filter(row => row.status === 'Underpaid').length} accounts awaiting payment review.`;
+  const underpaidCount = filtered.filter(row => row.status === 'Underpaid').length;
+  document.getElementById('leakage-count').textContent = `${underpaidCount} ${underpaidCount === 1 ? 'account' : 'accounts'} awaiting payment review.`;
   document.getElementById('workqueue-body').innerHTML = renderWorkQueue(filtered);
   document.getElementById('reconciliation-body').innerHTML = renderReconciliationRows(filtered);
   document.getElementById('reconciliation-totals').innerHTML = renderReconciliationTotals(filtered);

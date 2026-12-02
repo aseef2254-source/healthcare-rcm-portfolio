@@ -4,125 +4,275 @@
     "title": "End-to-end revenue cycle management",
     "headline": "Connect every step. Carry every claim forward.",
     "category": "Connected operations",
-    "summary": "Hands-on billing support that connects front-end readiness, claim processing, payment activity and follow-up.",
+    "summary": "Ongoing billing and AR support with clear handoffs, prioritized queues and visibility into unresolved work.",
     "problem": "When each team sees only its own queue, unresolved questions travel with the claim. Coverage exceptions, rejected submissions, payment discrepancies and unclear follow-up ownership can accumulate without a shared view of what needs to happen next.",
     "approach": [
-      {"title":"Establish the operating picture","text":"Review the practice's service mix, systems, payer workflows, open queues and reporting needs. Agree on responsibilities and escalation paths before changing the process."},
-      {"title":"Connect readiness with submission","text":"Bring eligibility, benefits and authorization information into the claim workflow. Review submissions and clearinghouse responses, with defined follow-up for rejected or incomplete items."},
-      {"title":"Follow through to resolution","text":"Coordinate payment posting, AR follow-up, patient billing and exception review. Keep next actions, ownership and supporting evidence visible in the agreed reporting process."}
+      {
+        "title": "Establish the operating picture",
+        "text": "Review the practice's service mix, systems, payer workflows, open queues and reporting needs. Agree on responsibilities and escalation paths before changing the process."
+      },
+      {
+        "title": "Connect readiness with submission",
+        "text": "Bring eligibility, benefits and authorization information into the claim workflow. Review submissions and clearinghouse responses, with defined follow-up for rejected or incomplete items."
+      },
+      {
+        "title": "Follow through to resolution",
+        "text": "Coordinate payment posting, AR follow-up, patient billing and exception review. Keep next actions, ownership and supporting evidence visible in the agreed reporting process."
+      }
     ],
-    "deliverables": ["An agreed billing workflow and responsibility map","Claim, rejection and follow-up work queues","Payment-posting and unresolved-exception review","Operational reporting with defined measures and review cadence"],
+    "deliverables": [
+      "A workflow map showing agreed tasks, handoffs and escalation owners",
+      "Work queues with status, next action, owner and follow-up date",
+      "A payment-posting and unresolved-exception review",
+      "A reporting view of completed work, open issues and decisions needed"
+    ],
     "value": "A connected process gives practice leaders a clearer view of outstanding work and helps the team distinguish an isolated claim issue from a recurring operational problem.",
     "scope": "Eligibility and benefits verification; claims submission; clearinghouse management; payment posting; AR management; patient billing; operational reporting.",
-    "flow": ["Readiness","Submission","Payment","Follow-through"],
+    "flow": [
+      "Readiness",
+      "Submission",
+      "Payment",
+      "Follow-through"
+    ],
     "relatedProject": "operations-sops",
     "relatedTitle": "RCM task management & SOPs",
     "fit": "Practices and RCM companies seeking ongoing independent contractor support with an agreed operating scope.",
-    "boundary": "Scope and reporting are agreed around your systems, access and workload. Payment outcomes depend on the claim, payer requirements and available documentation."
+    "boundary": "Scope and reporting are agreed around your systems, access and workload. Payment outcomes depend on the claim, payer requirements and available documentation.",
+    "engagementFormat": "Ongoing independent contractor support, with defined responsibilities.",
+    "startingPoint": "Review your service mix, billing systems, current queues and the handoffs that need support.",
+    "scopeAgreement": "Agree which tasks I own, which decisions remain with your team, the reporting cadence and how exceptions are escalated.",
+    "firstDeliverable": "An agreed responsibility map and a prioritized work queue.",
+    "proofNote": "Completed task-management and SOP work shows how billing activity can be organized around clear ownership.",
+    "proofLabel": "Review the operations case study"
   },
   {
     "slug": "behavioral-health-billing",
     "title": "Behavioral health billing",
     "headline": "The claim should tell the same story as the care.",
     "category": "Specialty understanding",
-    "summary": "Billing support informed by the relationship between service, authorization, documentation, level of care and payer response.",
+    "summary": "Billing support for behavioral health practices and treatment programs, with close attention to authorization, documentation and payer follow-up.",
     "problem": "An authorization number or a transmitted claim does not resolve every billing question. A mismatch between the service delivered, approved level of care, documented support and reported claim information can leave the account exposed to rework.",
     "approach": [
-      {"title":"Understand the service context","text":"Review the billing workflow for mental health, substance use treatment, psychiatry, psychotherapy and the applicable level of care. Connect benefits and authorization information with the intended services."},
-      {"title":"Investigate the alignment","text":"Examine the relationship among authorization dates and units, clinical documentation, diagnosis, CPT/HCPCS, modifiers and provider configuration. Route clinical or coding questions to the appropriate authorized professional."},
-      {"title":"Turn exceptions into controls","text":"Trace Medicaid, MCO and commercial payer issues through the actual response and claim history. Use recurring findings to improve pre-submission checks and operational handoffs."}
+      {
+        "title": "Understand the service context",
+        "text": "Review the billing workflow for mental health, substance use treatment, psychiatry, psychotherapy and the applicable level of care. Connect benefits and authorization information with the intended services."
+      },
+      {
+        "title": "Investigate the alignment",
+        "text": "Examine the relationship among authorization dates and units, clinical documentation, diagnosis, CPT/HCPCS, modifiers and provider configuration. Route clinical or coding questions to the appropriate authorized professional."
+      },
+      {
+        "title": "Turn exceptions into controls",
+        "text": "Trace Medicaid, MCO and commercial payer issues through the actual response and claim history. Use recurring findings to improve pre-submission checks and operational handoffs."
+      }
     ],
-    "deliverables": ["A service-specific billing workflow review","Authorization and documentation exception tracking","Payer-response investigation and escalation notes","Practical readiness checks and team guidance"],
+    "deliverables": [
+      "A billing workflow mapped to your service settings and responsibilities",
+      "An authorization and documentation exception log with next actions",
+      "Payer-response investigation notes and escalation paths",
+      "Pre-submission readiness checks and practical team guidance"
+    ],
     "value": "A specialty-aware workflow makes the underlying questions easier to recognize and resolve before they become a recurring AR pattern.",
     "scope": "Mental health; substance use disorder; psychiatry; psychotherapy; outpatient services; IOP; PHP; residential treatment; detoxification. Additional ABA workflow exposure is represented within its actual scope.",
-    "flow": ["Service","Authorization","Documentation","Claim"],
+    "flow": [
+      "Service",
+      "Authorization",
+      "Documentation",
+      "Claim"
+    ],
     "relatedProject": "eligibility-vob",
     "relatedTitle": "Eligibility & VOB framework",
     "fit": "Behavioral health practices and treatment providers needing hands-on billing support across outpatient and higher levels of care.",
-    "boundary": "Requirements vary by payer, plan, service and date. Clinical decisions and coding determinations remain with the appropriately authorized professionals."
+    "boundary": "Requirements vary by payer, plan, service and date. Clinical decisions and coding determinations remain with the appropriately authorized professionals.",
+    "engagementFormat": "Ongoing specialty billing support or a focused workflow review.",
+    "startingPoint": "Discuss your levels of care, payer mix and the billing exceptions that repeatedly delay account resolution.",
+    "scopeAgreement": "Define the services, queues and payer issues in scope, along with who owns clinical documentation and coding decisions.",
+    "firstDeliverable": "A service-specific review of billing handoffs and unresolved readiness questions.",
+    "proofNote": "The public eligibility and VOB framework demonstrates the readiness checks and exception handoffs behind this approach.",
+    "proofLabel": "Explore the verification framework"
   },
   {
     "slug": "revenue-recovery",
-    "title": "Revenue recovery",
+    "title": "AR & denial resolution",
     "headline": "Find the reason revenue stopped moving.",
     "category": "Investigation & resolution",
-    "summary": "Focused AR and denial work that follows the evidence to the appropriate correction, appeal, reconciliation or escalation.",
+    "summary": "Focused investigation of aged claims, recurring denials and payer discrepancies, with a documented next action for each account.",
     "problem": "Repeated claim-status checks can keep an account active without moving it toward resolution. Aging AR may combine administrative errors, payer discrepancies, documentation requests, coverage coordination and underpayments that require different responses.",
     "approach": [
-      {"title":"Prioritize the right accounts","text":"Review aging, current status, available evidence, filing limits and unresolved actions. Establish a work queue with a clear reason for priority and a defined next step."},
-      {"title":"Investigate before acting","text":"Trace eligibility, authorization, coding-related exceptions, COB, provider information, payer responses and medical-record requests. Reconcile the account history before choosing a submission or appeal path."},
-      {"title":"Document resolution and recurrence","text":"Prepare or coordinate corrected claims, reconsiderations, appeals and payer investigations within the agreed scope. Record the evidence, follow-up date and corrective action needed to address repeat issues."}
+      {
+        "title": "Prioritize the right accounts",
+        "text": "Review aging, current status, available evidence, filing limits and unresolved actions. Establish a work queue with a clear reason for priority and a defined next step."
+      },
+      {
+        "title": "Investigate before acting",
+        "text": "Trace eligibility, authorization, coding-related exceptions, COB, provider information, payer responses and medical-record requests. Reconcile the account history before choosing a submission or appeal path."
+      },
+      {
+        "title": "Document resolution and recurrence",
+        "text": "Prepare or coordinate corrected claims, reconsiderations, appeals and payer investigations within the agreed scope. Record the evidence, follow-up date and corrective action needed to address repeat issues."
+      }
     ],
-    "deliverables": ["A prioritized aging and denial work queue","Claim-level investigation notes and next-action ownership","Corrected-claim, reconsideration or appeal coordination","Recurring-denial findings and preventive recommendations"],
+    "deliverables": [
+      "An aging and denial work queue with clear prioritization reasons",
+      "Investigation notes recording evidence, current status and the next action",
+      "Corrected-claim, reconsideration and appeal tracking within the agreed scope",
+      "Recurring-issue findings with proposed preventive checks and owners"
+    ],
     "value": "Evidence-led follow-up makes work more deliberate and gives leadership clearer visibility into blocked accounts, actions taken and issues that need escalation.",
     "scope": "Aging AR; complex denials; appeals; reconsiderations; corrected claims; payer investigations; underpayment review; timely filing; coordination of benefits; medical-record requests.",
-    "flow": ["Signal","Evidence","Resolution path","Prevention"],
+    "flow": [
+      "Signal",
+      "Evidence",
+      "Resolution path",
+      "Prevention"
+    ],
     "relatedProject": "denial-root-cause",
     "relatedTitle": "Denial root-cause analysis",
     "fit": "Teams with aged claims, recurring denials or payer issues requiring a focused investigation project.",
-    "boundary": "No recovery amount or payment result is guaranteed. Actions depend on the applicable payer requirements, deadlines and evidence available."
+    "boundary": "No recovery amount or payment result is guaranteed. Actions depend on the applicable payer requirements, deadlines and evidence available.",
+    "engagementFormat": "A defined AR or denial project, or ongoing follow-up support.",
+    "startingPoint": "Describe the age and type of unresolved accounts, recurring denial reasons and any approaching deadlines.",
+    "scopeAgreement": "Agree the account population, investigation priorities, available evidence and how progress will be reviewed.",
+    "firstDeliverable": "A prioritized review queue with reasons for action and unresolved evidence requests.",
+    "proofNote": "A public root-cause analysis framework and ten-record synthetic dataset show the investigation method. They are not recovery results.",
+    "proofLabel": "Explore the denial framework"
   },
   {
     "slug": "revenue-integrity",
     "title": "Revenue integrity",
     "headline": "Make the payment story add up.",
     "category": "Financial control",
-    "summary": "Reconciliation and exception analysis connecting posted payments, remittances, deposits and corrective actions.",
+    "summary": "A structured review of remittances, posted payments and deposits that separates confirmed matches from items needing investigation.",
     "problem": "A posted payment, an ERA/EOB and a bank deposit may describe different parts of the same transaction. When confirmed matches and unresolved differences remain mixed together, financial review loses focus and recurring exceptions become harder to see.",
     "approach": [
-      {"title":"Compare the available records","text":"Review PMS payment records, remittance detail and deposit information within authorized access. Where applicable, compare reimbursement with the supported agreement terms and explain adjustments."},
-      {"title":"Separate matches from exceptions","text":"Distinguish confirmed reconciliation from items needing investigation. Keep the discrepancy, supporting evidence, current status and responsible next action visible."},
-      {"title":"Find the operational cause","text":"Connect recurring posting, payment and workflow exceptions to root-cause review. Develop corrective action and preventive checks that can be revisited after implementation."}
+      {
+        "title": "Compare the available records",
+        "text": "Review PMS payment records, remittance detail and deposit information within authorized access. Where applicable, compare reimbursement with the supported agreement terms and explain adjustments."
+      },
+      {
+        "title": "Separate matches from exceptions",
+        "text": "Distinguish confirmed reconciliation from items needing investigation. Keep the discrepancy, supporting evidence, current status and responsible next action visible."
+      },
+      {
+        "title": "Find the operational cause",
+        "text": "Connect recurring posting, payment and workflow exceptions to root-cause review. Develop corrective action and preventive checks that can be revisited after implementation."
+      }
     ],
-    "deliverables": ["A payment reconciliation workflow","A structured exception and discrepancy log","Revenue-leakage and underpayment investigation findings","Root-cause review, corrective actions and preventive controls"],
+    "deliverables": [
+      "A defined payment-matching and reconciliation workflow",
+      "An exception log with source references, status, owner and next action",
+      "Supported underpayment and revenue-leakage investigation findings",
+      "Root-cause findings and agreed corrective controls for recurring differences"
+    ],
     "value": "A disciplined reconciliation process supports clearer financial visibility and a more focused review of unresolved differences. An exception remains a question until the evidence explains it.",
     "scope": "Insurance payment reconciliation; ERA/EOB review; bank-deposit comparison; revenue leakage identification; root-cause analysis; corrective action planning; preventive controls.",
-    "flow": ["Payment record","Remittance","Deposit","Exception review"],
+    "flow": [
+      "Payment record",
+      "Remittance",
+      "Deposit",
+      "Exception review"
+    ],
     "relatedProject": "payment-reconciliation",
     "relatedTitle": "Insurance payment reconciliation",
     "fit": "Practice owners and financial teams seeking clearer payment visibility or a structured review of recurring discrepancies.",
-    "boundary": "This is operational revenue cycle support. Work proceeds within the agreed access and evidence; an identified discrepancy is not automatically a confirmed financial loss."
+    "boundary": "This is operational revenue cycle support. Work proceeds within the agreed access and evidence; an identified discrepancy is not automatically a confirmed financial loss.",
+    "engagementFormat": "A focused reconciliation review or recurring exception-management support.",
+    "startingPoint": "Identify the payment period, systems and types of differences your team cannot readily explain.",
+    "scopeAgreement": "Agree the records available, reconciliation basis, review period and responsibility for posting corrections or payer follow-up.",
+    "firstDeliverable": "A reconciliation structure that separates matched items, posting differences and deposit questions.",
+    "proofNote": "Completed professional reconciliation work illustrates the comparison of posted payments, remittances and bank deposits.",
+    "proofLabel": "Review the reconciliation case study"
   },
   {
     "slug": "operational-transformation",
-    "title": "Operational transformation",
+    "title": "RCM operations & team development",
     "headline": "Resolve the claim. Improve the system behind it.",
     "category": "People & process",
-    "summary": "Workflow review, SOPs, reporting and team development that make revenue cycle knowledge easier to apply consistently.",
+    "summary": "Practical workflow reviews, SOPs and training that help billing teams make consistent decisions and carry work through each handoff.",
     "problem": "A process can depend too heavily on individual knowledge. Unclear handoffs, inconsistent documentation, disconnected spreadsheets and manual repetition make it difficult to understand what is happening or teach a better way of working.",
     "approach": [
-      {"title":"Map the actual workflow","text":"Review how work enters the system, changes hands and reaches resolution. Examine configuration-related questions, recurring exceptions and reporting definitions with the responsible stakeholders."},
-      {"title":"Make the process repeatable","text":"Develop practical SOPs, ownership rules and escalation guidance. Connect training to the team's actual billing and AR workflows, including the context behind common exceptions."},
-      {"title":"Improve visibility and evaluate automation","text":"Organize operational and financial reporting around useful decisions. Assess repetitive steps for workflow automation or AI-assisted improvement, with human review, privacy and agreed controls. These are scoped opportunities rather than claims of an existing automation product."}
+      {
+        "title": "Map the actual workflow",
+        "text": "Review how work enters the system, changes hands and reaches resolution. Examine configuration-related questions, recurring exceptions and reporting definitions with the responsible stakeholders."
+      },
+      {
+        "title": "Make the process repeatable",
+        "text": "Develop practical SOPs, ownership rules and escalation guidance. Connect training to the team's actual billing and AR workflows, including the context behind common exceptions."
+      },
+      {
+        "title": "Improve visibility and evaluate automation",
+        "text": "Organize operational and financial reporting around useful decisions. Assess repetitive steps for workflow automation or AI-assisted improvement, with human review, privacy and agreed controls. These are scoped opportunities rather than claims of an existing automation product."
+      }
     ],
-    "deliverables": ["A current-state workflow and improvement plan","SOPs, task-management structures and escalation guidance","Billing/AR training resources and team-development support","Reporting definitions and a scoped automation opportunity assessment"],
+    "deliverables": [
+      "A workflow review showing unclear ownership, repeated work and proposed changes",
+      "Usable SOPs, task-management structures and escalation guidance",
+      "Billing and AR training resources aligned to agreed responsibilities",
+      "Reporting definitions and an assessment of suitable automation opportunities"
+    ],
     "value": "Clearer workflows and shared process knowledge help teams sustain consistent execution. Useful reporting connects the work being done with the questions leaders need to answer.",
     "scope": "Billing workflow optimization; system configuration review; SOP development; team leadership and training; operational reporting; financial analytics; assessment of automation and AI-assisted improvement opportunities.",
-    "flow": ["Observe","Design","Train","Review"],
+    "flow": [
+      "Observe",
+      "Design",
+      "Train",
+      "Review"
+    ],
     "relatedProject": "operations-sops",
     "relatedTitle": "RCM task management & SOPs",
     "fit": "RCM leaders seeking clearer ownership, stronger documentation and a practical approach to recurring process problems.",
-    "boundary": "Automation and AI-assisted workflows are developing areas of focus. Any implementation requires a defined scope, appropriate access and review; no unsupported completed deployment is implied."
+    "boundary": "Automation and AI-assisted workflows are developing areas of focus. Any implementation requires a defined scope, appropriate access and review; no unsupported completed deployment is implied.",
+    "engagementFormat": "A scoped process-improvement project or ongoing operational support.",
+    "startingPoint": "Discuss the handoffs, recurring questions or reporting gaps that are slowing your team down.",
+    "scopeAgreement": "Select the workflows to review, the people who approve changes and the documentation and training to be delivered.",
+    "firstDeliverable": "A current-state workflow with prioritized improvement opportunities.",
+    "proofNote": "Completed task-management, SOP and training work provides the operational foundation for this service.",
+    "proofLabel": "Review the operations case study"
   },
   {
     "slug": "credentialing-contracting",
     "title": "Credentialing & contracting support",
     "headline": "Keep the requirements, owners and follow-ups connected.",
     "category": "Research & coordination",
-    "summary": "Careful research, tracking and coordination support for payer enrollment and contracting workflows.",
+    "summary": "Research, follow-up tracking and administrative coordination alongside your authorized credentialing and contracting team.",
     "problem": "Provider setup and payer requirements can create billing questions that extend beyond an individual claim. Missing follow-up, unclear group affiliation or an unresolved enrollment question can leave operational teams uncertain about the next step.",
     "approach": [
-      {"title":"Research the applicable requirement","text":"Review provider enrollment, group affiliation, supervised-billing and contract-related questions against the relevant payer source. Identify the date, context and outstanding clarification needed."},
-      {"title":"Track and coordinate","text":"Maintain a clear record of requested items, follow-up status and responsible parties. Coordinate with the authorized provider, credentialing team or contracting stakeholder rather than assuming their decision-making authority."},
-      {"title":"Connect setup with billing readiness","text":"Help operational teams understand unresolved payer setup, EFT/ERA enrollment and affiliation issues that affect their workflow. Escalate interpretation and approval decisions to the appropriate specialist."}
+      {
+        "title": "Research the applicable requirement",
+        "text": "Review provider enrollment, group affiliation, supervised-billing and contract-related questions against the relevant payer source. Identify the date, context and outstanding clarification needed."
+      },
+      {
+        "title": "Track and coordinate",
+        "text": "Maintain a clear record of requested items, follow-up status and responsible parties. Coordinate with the authorized provider, credentialing team or contracting stakeholder rather than assuming their decision-making authority."
+      },
+      {
+        "title": "Connect setup with billing readiness",
+        "text": "Help operational teams understand unresolved payer setup, EFT/ERA enrollment and affiliation issues that affect their workflow. Escalate interpretation and approval decisions to the appropriate specialist."
+      }
     ],
-    "deliverables": ["Payer-requirement research with source references","Enrollment and credentialing follow-up tracking","Group-affiliation and contracting coordination notes","EFT/ERA enrollment support and billing-readiness handoffs"],
+    "deliverables": [
+      "Payer-requirement research with source links and open questions",
+      "Enrollment or credentialing follow-up tracking with responsible parties",
+      "Group-affiliation and contracting coordination notes",
+      "Agreed EFT/ERA enrollment support and billing-readiness handoffs"
+    ],
     "value": "A clear coordination record helps stakeholders see what is known, what remains outstanding and who needs to act next.",
     "scope": "Provider enrollment research; credentialing follow-up; payer contracting coordination; group-affiliation workflows; supervised-billing research; contract-requirement research; EFT/ERA enrollment support.",
-    "flow": ["Research","Track","Coordinate","Handoff"],
+    "flow": [
+      "Research",
+      "Track",
+      "Coordinate",
+      "Handoff"
+    ],
     "relatedProject": "eligibility-vob",
     "relatedTitle": "A related example of structured readiness controls",
     "fit": "Teams seeking research and administrative coordination alongside their authorized credentialing or contracting professionals.",
-    "boundary": "This is a developing area of professional focus. The offering is support and coordination; it does not represent independent credentialing authority, legal contract advice, or a guarantee of payer acceptance."
+    "boundary": "This is a developing area of professional focus. The offering is support and coordination; it does not represent independent credentialing authority, legal contract advice, or a guarantee of payer acceptance.",
+    "engagementFormat": "Defined research and coordination support within an agreed scope.",
+    "startingPoint": "Outline the enrollment or payer-setup question, the responsible stakeholders and what remains unresolved.",
+    "scopeAgreement": "Confirm the support tasks, authoritative payer sources and the specialist who owns interpretation, submissions and approvals.",
+    "firstDeliverable": "A source-referenced requirement and follow-up tracker.",
+    "proofNote": "The related verification framework illustrates structured readiness tracking. It is not presented as a completed credentialing or contracting project.",
+    "proofLabel": "See the readiness-tracking approach"
   }
 ]
